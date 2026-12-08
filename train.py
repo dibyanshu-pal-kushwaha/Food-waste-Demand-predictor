@@ -34,7 +34,6 @@ def main() -> None:
     df = pd.read_csv(DATA_PATH)
     df = df.drop_duplicates()
 
-    # Drop rows where the target value is missing or negative
     df = df.dropna(subset=[TARGET_COL])
     df = df[df[TARGET_COL] >= 0]
 
