@@ -41,7 +41,6 @@ def main() -> None:
     X = df[NUMERIC_FEATURES + CATEGORICAL_FEATURES]
     y = df[TARGET_COL]
 
-    # 80% training, 20% testing on unseen rows
     X_train, X_test, y_train, y_test = train_test_split(
         X, y, test_size=0.2, random_state=42
     )
